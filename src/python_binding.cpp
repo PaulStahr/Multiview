@@ -701,8 +701,6 @@ public:
     python_environment(){
         PyImport_AppendInittab("Multiview", &PyInit_Multiview);
         Py_Initialize();
-        PyEval_InitThreads();
-        assert(PyEval_ThreadsInitialized());
     }
 
     ~python_environment(){
